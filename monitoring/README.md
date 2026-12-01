@@ -4,18 +4,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kirov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-30 05:31 UTC, Kirov Oblast: Official Internet Portal of Legal Information (region43): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-01 05:37 UTC, Kirov Oblast: Official Internet Portal of Legal Information (region43): 10 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Kirov Oblast: Official Internet Portal of Legal Information (region43)](http://publication.pravo.gov.ru/documents/block/region43) | `zakony-<year>/` | daily | 2026-11-30 05:31 UTC | no change | watched |
+| [Kirov Oblast: Official Internet Portal of Legal Information (region43)](http://publication.pravo.gov.ru/documents/block/region43) | `zakony-<year>/` | daily | 2026-12-01 05:37 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 05:36](checks/2026-12.md#ru-pravo-kirov-20261201t053652z) | pravo-kirov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-30 05:30](checks/2026-11.md#ru-pravo-kirov-20261130t053059z) | pravo-kirov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-29 05:31](checks/2026-11.md#ru-pravo-kirov-20261129t053129z) | pravo-kirov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
 | [2026-11-28 05:37](checks/2026-11.md#ru-pravo-kirov-20261128t053758z) | pravo-kirov | 10 | 0 | 0 | 0 | 0 (0) | no change | — |
