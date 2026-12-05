@@ -1,6 +1,6 @@
 # Kirov Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 19 versions, from 2026-02-25 (latest in force: 2026-11-25) · <http://publication.pravo.gov.ru/documents/block/region43>
+Законы 2026 · 20 versions, from 2026-02-25 (latest in force: 2026-12-04) · <http://publication.pravo.gov.ru/documents/block/region43>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -16,6 +16,15 @@
 | Закон № 18-ЗО | [18-zo.md](18-zo.md) | 1 | 2026-11-25 |
 | Закон № 19-ЗО | [19-zo.md](19-zo.md) | 1 | 2026-11-25 |
 | Закон № 2-ЗО | [2-zo.md](2-zo.md) | 1 | 2026-10-20 |
+| Закон № 20-ЗО | [20-zo.md](20-zo.md) | 1 | 2026-12-04 |
+| Закон № 21-ЗО | [21-zo.md](21-zo.md) | 1 | 2026-12-04 |
+| Закон № 22-ЗО | [22-zo.md](22-zo.md) | 1 | 2026-12-04 |
+| Закон № 23-ЗО | [23-zo.md](23-zo.md) | 1 | 2026-12-04 |
+| Закон № 24-ЗО | [24-zo.md](24-zo.md) | 1 | 2026-12-04 |
+| Закон № 25-ЗО | [25-zo.md](25-zo.md) | 1 | 2026-12-04 |
+| Закон № 26-ЗО | [26-zo.md](26-zo.md) | 1 | 2026-12-04 |
+| Закон № 27-ЗО | [27-zo.md](27-zo.md) | 1 | 2026-12-04 |
+| Закон № 28-ЗО | [28-zo.md](28-zo.md) | 1 | 2026-12-04 |
 | Закон № 3-ЗО | [3-zo.md](3-zo.md) | 1 | 2026-10-20 |
 | Закон № 4-ЗО | [4-zo.md](4-zo.md) | 1 | 2026-10-26 |
 | Закон № 462-ЗО | [462-zo.md](462-zo.md) | 0 |  |
