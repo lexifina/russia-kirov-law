@@ -6,7 +6,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Kirov Oblast: Official Internet Portal of Legal Information (region43) · `russia/kirov/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-07 05:39 UTC**.
+- The official source last read and every act held here checked against it: **2026-12-08 05:39 UTC**.
 - Acts held here: 1 304; current at the source: 1 304; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
