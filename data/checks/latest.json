@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:10:07Z",
+ "generated": "2026-12-10T01:05:55Z",
  "latest": {
   "pravo-kirov|russia/kirov/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1304,
     "source_in_scope": 1304
    },
-   "check_id": "ru-pravo-kirov-20261209T152858Z",
+   "check_id": "ru-pravo-kirov-20261210T002118Z",
    "commits": null,
    "corpus": "russia/kirov/acts",
    "error": null,
-   "finished": "2026-12-09T15:29:34Z",
+   "finished": "2026-12-10T00:21:51Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region43: 1304 law-type documents listed (every page read); 1304 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1304 law-type documents in block region43; newest published 2026-12-04",
    "source": "pravo-kirov",
-   "started": "2026-12-09T15:28:58Z",
+   "started": "2026-12-10T00:21:18Z",
    "unexplained": 0,
    "update": {
     "parts": []
