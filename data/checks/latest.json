@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-13T15:08:38Z",
+ "generated": "2026-12-14T15:09:46Z",
  "latest": {
   "pravo-kirov|russia/kirov/acts": {
-   "attempt": 5,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kirov-20261213T150453Z",
+   "check_id": "ru-pravo-kirov-20261214T150535Z",
    "commits": null,
    "corpus": "russia/kirov/acts",
    "error": "RuntimeError: russia-kirov-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-13T15:04:55Z",
+   "finished": "2026-12-14T15:05:37Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kirov",
-   "started": "2026-12-13T15:04:53Z",
+   "started": "2026-12-14T15:05:35Z",
    "unexplained": 0,
    "verify": null
   }
