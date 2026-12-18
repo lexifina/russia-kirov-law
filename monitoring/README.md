@@ -4,7 +4,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Kirov Oblast only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-17 15:05 UTC, Kirov Oblast: Official Internet Portal of Legal Information (region43): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-18 23:39 UTC, Kirov Oblast: Official Internet Portal of Legal Information (region43): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -16,6 +16,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 23:39](checks/2026-12.md#ru-pravo-kirov-20261218t233900z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 11:05](checks/2026-12.md#ru-pravo-kirov-20261218t110515z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 09:04](checks/2026-12.md#ru-pravo-kirov-20261218t090455z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 08:04](checks/2026-12.md#ru-pravo-kirov-20261218t080452z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 05:10](checks/2026-12.md#ru-pravo-kirov-20261218t051057z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 15:05](checks/2026-12.md#ru-pravo-kirov-20261217t150508z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 14:06](checks/2026-12.md#ru-pravo-kirov-20261217t140657z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 13:05](checks/2026-12.md#ru-pravo-kirov-20261217t130518z) | pravo-kirov | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
